@@ -1,0 +1,320 @@
+/* Reset cơ bản */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* nền trang */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f4f6f9;
+}
+
+/* tiêu đề */
+h1 {
+  text-align: center;
+  margin-top: 20px;
+  color: #d0ff00;
+}
+
+h2 {
+  text-align: center;
+  margin: 20px;
+  color: #00bfff;
+}
+
+/* menu */
+.menu {
+  width: 100%;
+  background: #2c3e50;
+  padding: 15px;
+  text-align: center;
+}
+
+.menu a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  font-size: 18px;
+}
+
+.menu a:hover {
+  color: #f1c40f;
+}
+
+/* bảng */
+table {
+  width: 80%;
+  margin: auto;
+  border-collapse: collapse;
+  background: white;
+}
+
+table th {
+  background: #3498db;
+  color: white;
+  padding: 10px;
+}
+
+table td {
+  padding: 10px;
+  text-align: center;
+  border: 1px solid #ddd;
+}
+
+table tr:nth-child(even) {
+  background: #f2f2f2;
+}
+
+/* nút */
+button {
+  background: #27ae60;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+button:hover {
+  background: #219150;
+}
+
+/* input */
+input,
+select {
+  width: 250px;
+  padding: 8px;
+  margin: 5px;
+}
+
+/* form */
+form {
+  width: 300px;
+  margin: auto;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+/* link button */
+a.btn {
+  background: #e74c3c;
+  color: white;
+  padding: 5px 10px;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+a.btn:hover {
+  background: #c0392b;
+}
+/* ===== LOGIN PAGE ===== */
+
+.login-page {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #4facfe, #00f2fe);
+}
+
+.login-box {
+  width: 350px;
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+.login-box h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.login-box input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.login-box button {
+  width: 100%;
+  padding: 12px;
+  background: #3498db;
+  border: none;
+  color: white;
+  font-size: 16px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.login-box button:hover {
+  background: #2980b9;
+}
+
+.login-box p {
+  text-align: center;
+  margin-top: 15px;
+}
+.btn {
+  padding: 10px 15px;
+  background: #3498db;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+.btn:hover {
+  background: #2980b9;
+}
+/* ===== DASHBOARD CARDS ===== */
+
+.cards {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  margin-top: 40px;
+}
+
+.card {
+  background: white;
+  width: 220px;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.card h3 {
+  margin-bottom: 10px;
+  color: #555;
+}
+
+.card p {
+  font-size: 28px;
+  font-weight: bold;
+  color: #3498db;
+}
+/* Nút thêm */
+.btn-add {
+  background: #28a745;
+  color: white;
+  padding: 10px 15px;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+.btn-add:hover {
+  background: #218838;
+}
+
+/* Nút sửa */
+.btn-edit {
+  background: #007bff;
+  color: white;
+  padding: 6px 12px;
+  text-decoration: none;
+  border-radius: 4px;
+  margin-right: 5px;
+}
+
+.btn-edit:hover {
+  background: #0056b3;
+}
+
+/* Nút xóa */
+.btn-delete {
+  background: #dc3545;
+  color: white;
+  padding: 6px 12px;
+  text-decoration: none;
+  border-radius: 4px;
+}
+
+.btn-delete:hover {
+  background: #b02a37;
+}
+table {
+  width: 80%;
+  margin: auto;
+  border-collapse: collapse;
+  background: white;
+}
+
+th {
+  background: #3b8ec2;
+  color: white;
+  padding: 10px;
+}
+
+td {
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+  text-align: center;
+}
+
+tr:hover {
+  background: #f2f2f2;
+}
+.btn-add {
+  background: #28a745;
+  color: white;
+  padding: 10px 15px;
+  text-decoration: none;
+  border-radius: 6px;
+}
+
+.btn-edit {
+  background: #007bff;
+  color: white;
+  padding: 5px 10px;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+.btn-delete {
+  background: #dc3545;
+  color: white;
+  padding: 5px 10px;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+.btn-add:hover {
+  background: #218838;
+}
+.btn-edit:hover {
+  background: #0056b3;
+}
+.btn-delete:hover {
+  background: #c82333;
+}
+.library-banner {
+  height: 300px;
+  background: url("../images/hinh-anh-thu-vien-hien-dai-dep-nhat_104920809.jpg")
+    center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 48px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  text-shadow: 2px 2px 10px black;
+}
+.menu a:hover {
+  background: #1abc9c;
+  color: white;
+}
